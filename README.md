@@ -1,9 +1,9 @@
 <h1 align="center">Olá, eu sou o Wallysson</h1>
 
-<h3 align="center">Desenvolvedor Full Stack | Tecnólogo em ADS</h3>
+<h3 align="center">Desenvolvedor Backend | Tecnólogo em ADS</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;TypeScript+%2F+Node.js;Clean+Code+Enthusiast;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Backend+Developer;TypeScript+%2F+Node.js;Clean+Code+Enthusiast;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -26,16 +26,16 @@ Formado em **Análise e Desenvolvimento de Sistemas** pela Faculdade Impacta de 
 
 Apaixonado por tecnologia, clean code e resolução de problemas através do desenvolvimento de software — sempre buscando escrever algo um pouco melhor do que ontem.
 
--  Atualmente trabalhando com sistemas backend em **TypeScript / Node.js**
+-  Atualmente desenvolvo APIs, integrações entre sistemas e autenticação 2FA em **TypeScript / Node.js**, além de soluções com IA generativa
+-  Estudando **Java e Spring Boot**
 -  Sempre explorando novas ferramentas e boas práticas
--  Contato: **wallysson.dev@gmail.com**
 
 ---
 
 ### Stacks & Ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,python,go,express,flask,fastapi,nestjs,mysql,postgres,prisma,docker,git,github,vscode,figma,postman" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,nestjs,angular,react,nextjs,tailwind,python,flask,fastapi,go,mysql,postgres,redis,prisma,docker,git,github,vscode,figma,postman" alt="Skills" />
 </p>
 
 ---
@@ -43,8 +43,8 @@ Apaixonado por tecnologia, clean code e resolução de problemas através do des
 ###  GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=wallyssondev&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wallyssondev&layout=compact&hide_border=true&theme=default" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=WallyssonSousa&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WallyssonSousa&layout=compact&hide_border=true&theme=default" alt="Top Languages" />
 </p>
 
 ---
