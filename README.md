@@ -1,68 +1,39 @@
-<h1 align="center">Olá, eu sou o Wallysson</h1>
+<h1 align="center">Hi, I'm Wallysson</h1>
 
-<h3 align="center">Desenvolvedor Backend | Tecnólogo em ADS</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Backend+Developer;TypeScript+%2F+Node.js;Clean+Code+Enthusiast;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
-</p>
+<h3 align="center">Full Stack Developer | TypeScript · Node.js · Applied AI</h3>
 
 <p align="center">
-  <a href="https://wallysson-sousa.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfólio-Visitar-2E9EF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
+  <a href="https://wallysson-sousa.vercel.app/en" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-2E9EF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/wallyssonsousa/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:wallysson.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
 ---
 
-### Sobre mim
+### About me
 
-Formado em **Análise e Desenvolvimento de Sistemas** pela Faculdade Impacta de Tecnologia e Técnico em **Desenvolvimento de Sistemas** pela Etec Paulistano.
+I like building tools that solve real problems, end to end.
 
-Apaixonado por tecnologia, clean code e resolução de problemas através do desenvolvimento de software — sempre buscando escrever algo um pouco melhor do que ontem.
-
--  Atualmente desenvolvo APIs, integrações entre sistemas e autenticação 2FA em **TypeScript / Node.js**, além de soluções com IA generativa
--  Estudando **Java e Spring Boot**
--  Sempre explorando novas ferramentas e boas práticas
+- I build APIs, system integrations, two-factor authentication (2FA) and automations with **TypeScript / Node.js**, and I work on the front end too
+- I use AI in my development workflow and I'm interested in applied AI. I start a postgraduate program in **AI Engineering** in 2027
+- Degree in **Systems Analysis and Development** (Faculdade Impacta) and technical degree in **Systems Development** (Etec)
 
 ---
 
-### Stacks & Ferramentas
+### Projects
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,nestjs,angular,react,nextjs,tailwind,python,flask,fastapi,go,mysql,postgres,redis,prisma,docker,git,github,vscode,figma,postman" alt="Skills" />
-</p>
-
----
-
-###  GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=WallyssonSousa&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WallyssonSousa&layout=compact&hide_border=true&theme=default" alt="Top Languages" />
-</p>
+- **[Agenda WS](https://github.com/WallyssonSousa/ws_appointments_backend)**: multi-tenant online booking, with double-booking blocked at the database level
+- **[VIGIA](https://github.com/WallyssonSousa/vigia)**: desktop app that tracks posture and breaks with 100% local computer vision
+- **[Task Manager](https://github.com/WallyssonSousa/advanced-to-do_list-backend)**: team task API with hexagonal architecture
+- **[Seller](https://github.com/WallyssonSousa/seller-frontend)**: sales dashboard for merchants ([live](https://seller-frontend-dusky.vercel.app))
 
 ---
 
-### Redes Sociais
+### Stack & Tools
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/wallyssonsousa/" target="_blank">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/wallyssonsousa_/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
-  </a>
-  <a href="mailto:wallysson.dev@gmail.com">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=gmail" alt="Gmail" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=wallyssondev&label=Visualizações&color=2E9EF7&style=flat" alt="Visitor Count" />
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,nestjs,react,nextjs,angular,tailwind,python,flask,mysql,postgres,redis,docker,git" alt="Skills" />
 </p>
