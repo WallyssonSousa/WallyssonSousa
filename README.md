@@ -1,39 +1,35 @@
-<h1 align="center">Hi, I'm Wallysson</h1>
+# Wallysson Sousa
 
-<h3 align="center">Full Stack Developer | TypeScript · Node.js · Applied AI</h3>
+Full stack developer in São Paulo, working mostly on the back end with TypeScript and Node.js. I build APIs, system integrations, two-factor authentication and automations, and I like taking a project from the database to the screen.
 
-<p align="center">
-  <a href="https://wallysson-sousa.vercel.app/en" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2E9EF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/wallyssonsousa/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+[Portfolio](https://wallysson-sousa.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/wallyssonsousa/) · [Resume](https://wallysson-sousa.vercel.app/en/cv)
 
----
+## Projects
 
-### About me
+### Agenda WS
 
-I like building tools that solve real problems, end to end.
+Online booking for small businesses. The database itself blocks double bookings, even with simultaneous requests.
 
-- I build APIs, system integrations, two-factor authentication (2FA) and automations with **TypeScript / Node.js**, and I work on the front end too
-- I use AI in my development workflow and I'm interested in applied AI. I start a postgraduate program in **AI Engineering** in 2027
-- Degree in **Systems Analysis and Development** (Faculdade Impacta) and technical degree in **Systems Development** (Etec)
+TypeScript, Express, PostgreSQL, Next.js · [API](https://github.com/WallyssonSousa/ws_appointments_backend) · [Web](https://github.com/WallyssonSousa/ws_appointments_frontend)
 
----
+### VIGIA
 
-### Projects
+Desktop app that tracks posture and breaks through the webcam. All the computer vision runs on the user's machine.
 
-- **[Agenda WS](https://github.com/WallyssonSousa/ws_appointments_backend)**: multi-tenant online booking, with double-booking blocked at the database level
-- **[VIGIA](https://github.com/WallyssonSousa/vigia)**: desktop app that tracks posture and breaks with 100% local computer vision
-- **[Task Manager](https://github.com/WallyssonSousa/advanced-to-do_list-backend)**: team task API with hexagonal architecture
-- **[Seller](https://github.com/WallyssonSousa/seller-frontend)**: sales dashboard for merchants ([live](https://seller-frontend-dusky.vercel.app))
+TypeScript, Electron, React, MediaPipe · [Code](https://github.com/WallyssonSousa/vigia)
 
----
+### Task Manager
 
-### Stack & Tools
+Task management for teams, with a hexagonal architecture that keeps the domain independent of the framework.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,nestjs,react,nextjs,angular,tailwind,python,flask,mysql,postgres,redis,docker,git" alt="Skills" />
-</p>
+TypeScript, Express, PostgreSQL, Next.js · [API](https://github.com/WallyssonSousa/advanced-to-do_list-backend) · [Web](https://github.com/WallyssonSousa/advanced_to-do_list-frontend)
+
+## Tools I work with
+
+- **Back end:** Node.js, Express, NestJS, Python, Flask
+- **Front end:** Angular, React, Next.js, Tailwind CSS
+- **Data and infrastructure:** PostgreSQL, MySQL, Redis, Docker
+
+## Education
+
+Systems Analysis and Development at Faculdade Impacta. I start a postgraduate program in AI Engineering in 2027.
