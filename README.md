@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Wallysson Sousa, full stack developer">
+<img src="assets/banner.svg" width="100%" alt="Wallysson Sousa, full stack developer">
 
 I'm a full stack developer in São Paulo, working mostly on the back end with TypeScript and Node.js. I build APIs, system integrations, two-factor authentication and automations, and I like taking a project from the database to the screen.
 
