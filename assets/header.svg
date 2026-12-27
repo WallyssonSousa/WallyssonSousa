@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Wallysson Sousa, full stack developer" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+<style>
+.t{fill:#e8eefc;font-size:20px;font-weight:600}.m{fill:#93a4c3;font-size:18px}.box{fill:#111a30;stroke:#2b3b60;stroke-width:1.5}
+
+.e{fill:none;stroke:#22314f;stroke-width:1.2}
+.p{fill:none;stroke:#5aa9ff;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:14 200;stroke-dashoffset:16;animation:r0 6.5s linear infinite both}
+.p1{animation-name:r1}
+@keyframes r0{0%{stroke-dashoffset:16}18%,100%{stroke-dashoffset:-102}}
+@keyframes r1{0%,16%{stroke-dashoffset:16}34%,100%{stroke-dashoffset:-102}}
+.n{fill:#0a1020;stroke:#3f7fd6;stroke-width:2;animation:g 6.5s ease-in-out infinite}
+@keyframes g{0%,24%,100%{fill:#0a1020}10%{fill:#5aa9ff}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="898" height="218" rx="12" fill="#0a1020" stroke="#1f2b47"/>
+<path class="e" d="M540 55C615 55 615 38 690 38"/>
+<path class="e" d="M540 55C615 55 615 86 690 86"/>
+<path class="e" d="M540 55C615 55 615 134 690 134"/>
+<path class="e" d="M540 55C615 55 615 182 690 182"/>
+<path class="e" d="M540 110C615 110 615 38 690 38"/>
+<path class="e" d="M540 110C615 110 615 86 690 86"/>
+<path class="e" d="M540 110C615 110 615 134 690 134"/>
+<path class="e" d="M540 110C615 110 615 182 690 182"/>
+<path class="e" d="M540 165C615 165 615 38 690 38"/>
+<path class="e" d="M540 165C615 165 615 86 690 86"/>
+<path class="e" d="M540 165C615 165 615 134 690 134"/>
+<path class="e" d="M540 165C615 165 615 182 690 182"/>
+<path class="e" d="M690 38C765 38 765 55 840 55"/>
+<path class="e" d="M690 38C765 38 765 110 840 110"/>
+<path class="e" d="M690 38C765 38 765 165 840 165"/>
+<path class="e" d="M690 86C765 86 765 55 840 55"/>
+<path class="e" d="M690 86C765 86 765 110 840 110"/>
+<path class="e" d="M690 86C765 86 765 165 840 165"/>
+<path class="e" d="M690 134C765 134 765 55 840 55"/>
+<path class="e" d="M690 134C765 134 765 110 840 110"/>
+<path class="e" d="M690 134C765 134 765 165 840 165"/>
+<path class="e" d="M690 182C765 182 765 55 840 55"/>
+<path class="e" d="M690 182C765 182 765 110 840 110"/>
+<path class="e" d="M690 182C765 182 765 165 840 165"/>
+<path class="p p0" pathLength="100" style="animation-delay:0.0s" d="M540 55C615 55 615 86 690 86"/>
+<path class="p p1" pathLength="100" style="animation-delay:0.0s" d="M690 86C765 86 765 110 840 110"/>
+<path class="p p0" pathLength="100" style="animation-delay:1.3s" d="M540 165C615 165 615 134 690 134"/>
+<path class="p p1" pathLength="100" style="animation-delay:1.3s" d="M690 134C765 134 765 55 840 55"/>
+<path class="p p0" pathLength="100" style="animation-delay:2.6s" d="M540 110C615 110 615 38 690 38"/>
+<path class="p p1" pathLength="100" style="animation-delay:2.6s" d="M690 38C765 38 765 165 840 165"/>
+<path class="p p0" pathLength="100" style="animation-delay:3.9s" d="M540 55C615 55 615 182 690 182"/>
+<path class="p p1" pathLength="100" style="animation-delay:3.9s" d="M690 182C765 182 765 110 840 110"/>
+<path class="p p0" pathLength="100" style="animation-delay:5.2s" d="M540 165C615 165 615 86 690 86"/>
+<path class="p p1" pathLength="100" style="animation-delay:5.2s" d="M690 86C765 86 765 55 840 55"/>
+<circle class="n" style="animation-delay:0.0s" cx="540" cy="55" r="7"/>
+<circle class="n" style="animation-delay:1.1s" cx="540" cy="110" r="7"/>
+<circle class="n" style="animation-delay:2.2s" cx="540" cy="165" r="7"/>
+<circle class="n" style="animation-delay:0.8s" cx="690" cy="38" r="7"/>
+<circle class="n" style="animation-delay:1.9s" cx="690" cy="86" r="7"/>
+<circle class="n" style="animation-delay:3.0s" cx="690" cy="134" r="7"/>
+<circle class="n" style="animation-delay:4.1s" cx="690" cy="182" r="7"/>
+<circle class="n" style="animation-delay:1.6s" cx="840" cy="55" r="7"/>
+<circle class="n" style="animation-delay:2.7s" cx="840" cy="110" r="7"/>
+<circle class="n" style="animation-delay:3.8s" cx="840" cy="165" r="7"/>
+<text x="48" y="108" fill="#fff" font-size="46" font-weight="700">Wallysson Sousa</text>
+<text x="50" y="146" class="m" style="font-size:22px">Full stack developer</text>
+</svg>

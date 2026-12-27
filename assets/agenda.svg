@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="Two requests for the same time slot: the first is booked, the second is rejected" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+<style>
+.t{fill:#e8eefc;font-size:20px;font-weight:600}.m{fill:#93a4c3;font-size:18px}.box{fill:#111a30;stroke:#2b3b60;stroke-width:1.5}
+
+.a{animation:a 7s ease-in-out infinite;opacity:0;transform:translateX(400px)}
+@keyframes a{0%,8%{transform:translateX(0);opacity:1}24%{transform:translateX(378px);opacity:1}28%,94%{transform:translateX(400px);opacity:0}95%{transform:translateX(0);opacity:0}100%{transform:translateX(0);opacity:1}}
+.b{animation:b 7s ease-in-out infinite}
+@keyframes b{0%,14%{transform:translateX(0)}34%{transform:translateX(303px)}38%{transform:translateX(270px)}42%{transform:translateX(280px)}60%{transform:translateX(280px)}76%,100%{transform:translateX(0)}}
+.br{stroke:#ff7b7b;animation:br 7s linear infinite}
+@keyframes br{0%,33%{stroke:#5aa9ff}35%,88%{stroke:#ff7b7b}94%,100%{stroke:#5aa9ff}}
+.ok{opacity:0;animation:ok 7s linear infinite}
+@keyframes ok{0%,33%{opacity:1}35%,90%{opacity:0}94%,100%{opacity:1}}
+.no{animation:no 7s linear infinite}
+@keyframes no{0%,35%{opacity:0}37%,88%{opacity:1}92%,100%{opacity:0}}
+.s{animation:s 7s linear infinite}
+@keyframes s{0%,24%{opacity:0}28%,90%{opacity:1}94%,100%{opacity:0}}
+.req{fill:#111a30;stroke:#5aa9ff;stroke-width:1.5}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="898" height="188" rx="12" fill="#0a1020" stroke="#1f2b47"/>
+<rect class="box" x="500" y="30" width="112" height="130" rx="10"/><text class="t" x="556" y="102" text-anchor="middle">10:00</text>
+<rect class="box" x="625" y="30" width="112" height="130" rx="10"/><text class="t" x="681" y="102" text-anchor="middle">11:00</text>
+<rect class="box" x="750" y="30" width="112" height="130" rx="10"/><text class="t" x="806" y="102" text-anchor="middle">12:00</text>
+<g class="s"><rect x="500" y="30" width="112" height="130" rx="10" fill="#1d5fc4" stroke="#5aa9ff" stroke-width="1.5"/><text class="t" x="556" y="88" text-anchor="middle" fill="#fff">10:00</text><text x="556" y="116" text-anchor="middle" fill="#dbe9ff" font-size="18">Booked</text></g>
+<g class="a"><rect class="req" x="50" y="40" width="140" height="46" rx="23"/><text class="t" x="120" y="70" text-anchor="middle">10:00</text></g>
+<g class="b"><rect class="req br" x="50" y="104" width="140" height="46" rx="23"/><text class="t ok" x="120" y="134" text-anchor="middle">10:00</text><text class="t no" x="120" y="134" text-anchor="middle" style="fill:#ffb3b3">Slot taken</text></g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="An HTTP request reaches the domain through a port and leaves for the database and email adapters" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+<style>
+.t{fill:#e8eefc;font-size:20px;font-weight:600}.m{fill:#93a4c3;font-size:18px}.box{fill:#111a30;stroke:#2b3b60;stroke-width:1.5}
+
+.w{stroke:#2b3b60;stroke-width:2;fill:none}
+.q{fill:#5aa9ff;opacity:0;animation:6s ease-in-out infinite}
+.q1{animation-name:q1}.q2{animation-name:q2}.q3{animation-name:q3}
+@keyframes q1{0%,5%{transform:translate(0,0);opacity:0}8%{opacity:1}26%{transform:translate(148px,0);opacity:1}28%,100%{transform:translate(148px,0);opacity:0}}
+@keyframes q2{0%,42%{transform:translate(0,0);opacity:0}45%{opacity:1}62%{transform:translate(141px,-31px);opacity:1}65%,100%{transform:translate(141px,-31px);opacity:0}}
+@keyframes q3{0%,42%{transform:translate(0,0);opacity:0}45%{opacity:1}62%{transform:translate(141px,31px);opacity:1}65%,100%{transform:translate(141px,31px);opacity:0}}
+.hex{fill:#13294f;stroke:#5aa9ff;stroke-width:2.5;animation:h 6s ease-in-out infinite}
+@keyframes h{0%,25%,60%,100%{fill:#13294f}35%{fill:#1d5fc4}}
+.o{animation:o 6s linear infinite}@keyframes o{0%,61%,85%,100%{stroke:#2b3b60}67%{stroke:#5aa9ff}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="898" height="188" rx="12" fill="#0a1020" stroke="#1f2b47"/>
+
+<path class="w" d="M230 95H378M522 85L663 54M522 105L663 136"/>
+<polygon points="534.0,95.0 492.0,167.7 408.0,167.7 366.0,95.0 408.0,22.3 492.0,22.3" fill="none" stroke="#2b3b60" stroke-width="1.5" stroke-dasharray="4 6"/>
+<polygon class="hex" points="516.0,95.0 483.0,152.2 417.0,152.2 384.0,95.0 417.0,37.8 483.0,37.8"/><text class="t" x="450" y="102" text-anchor="middle">Domain</text>
+<rect class="box" x="100" y="70" width="130" height="50" rx="10"/><text class="t" x="165" y="102" text-anchor="middle">HTTP</text>
+<rect class="box o" x="663" y="29" width="150" height="50" rx="10"/><text class="t" x="738" y="61" text-anchor="middle">PostgreSQL</text>
+<rect class="box o" x="663" y="111" width="150" height="50" rx="10"/><text class="t" x="738" y="143" text-anchor="middle">Email</text>
+<circle class="q q1" cx="230" cy="95" r="7"/><circle class="q q2" cx="522" cy="85" r="7"/><circle class="q q3" cx="522" cy="105" r="7"/>
+</svg>
